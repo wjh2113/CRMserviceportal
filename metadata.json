@@ -1,0 +1,6 @@
+{
+  "name": "CRM Service Portal",
+  "description": "企业内部 CRM 统一工作入口、知识服务中心与 AI 智能助手体验平台",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
